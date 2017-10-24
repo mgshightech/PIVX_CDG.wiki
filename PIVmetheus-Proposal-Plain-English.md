@@ -1,14 +1,14 @@
 # PIVmetheus voting system proposal
 Wherever we begin, we and the world around us all will change with time. In subtle, complex and unpredictable ways. <br />
-Like the performance of a long journey, the decisions that we make will determine where we end more so than the place of our beginning. 
-Iteratively, the world will become a reflection of us, and we a reflection of the world. 
-Our pathways shall be defined by the rules of the game, both imposed and chosen, understood and misunderstood. 
+Like the performance of a long journey, the decisions that we make will determine where we end more so than the place of our beginning. <br />
+Iteratively, the world will become a reflection of us, and we a reflection of the world. <br />
+Our pathways shall be defined by the rules of the game, both imposed and chosen, understood and misunderstood. <br />
 Because choosing a consensus model is choosing a fate, we believe that the nature of the consensus model chosen is extremely important. 
 We believe it is worth the effort to build the model very carefully and very well. 
 
 The system we are about to present is a result of the input of many PIVX community members.  It is based upon many years of study of voting system history and behavior.  It also uses the best information available, including high class mathematics, to successfully represent small investors, avoid historical voting system problems, and produce decisions that maximize the value and success of PIVX.  PIVmetheus will make an icon of PIVX for high class community decision making. 
 
-Fundamentals
+## Fundamentals
 Presstab presented an original 3 layer voting model, which was pointed in what many of us believed to be a good direction.  However, the model was not capable of protecting the small investors, which we expect to actually be most of the individuals involved in the community.  
 The first responsibility of an exchange medium is to protect value.  After a lengthy discussion, we realized that protecting the small investors of the community was the most daunting challenge we had to face. 
 The problem is that the true bulk of investment and value in a cryptocurrency community is not actually currency, but the flesh and blood of the individuals who take part in the community.  The block chain however has no direct representation for an individual’s self, and no means of promising information about individuality or self-hood.  The information on the block chain is something of an illusion.  In order to make correct decisions, the voting model has to see through the illusion.  
@@ -24,7 +24,7 @@ We further recognize at this point that while our exact voting maths and methods
 If voting shows its self to be unreliable or “apathetic” for the network effect layer, Delegates, and delegated proof of stake may be built into “vote nodes” to support the weakness. 
 Many have requested the construction of an “easy voting utility” to encourage voting by making the task much easier. This should be a part of future plans. 
 
-Voting Math
+## Voting Math
 The fashion in which votes are weighted and combined has a huge impact on the behavior of the system. History has taught us some lessons regarding this issue.  Tweed voting https://www.youtube.com/watch?v=PJy8vTu66tE and the ravages of the two party system https://www.youtube.com/watch?v=s7tWHJfhiyo&list=PLPZwr9rnuY9pr4InUaLfjmX757UfE-DVY can be eliminated using iterative ranked voting.  This style of voting also allows the voters to chose between multiple solutions or proposals. 
 Iterative, ranked voting also encourages individuals to vote their sincere opinions. Including a Null (do nothing) option into the ranked voting allows votes that can fail all of the options provided, simply by choosing “do nothing” as the favorite choice.  This option simultaneously provides crucial negative feedback into the voting system.   https://www.researchgate.net/publication/235766330_Restricted_Manipulation_in_Iterative_Voting_Convergence_and_CondorcetEfficiency  .  
 To operate a must-choose vote, we need only to remove the null option. A ballot for three competing options may look something like this:
@@ -41,16 +41,16 @@ If we count votes ranked below “do nothing” as negative and those ranked abo
 For beginners, we can give Masternodes 50% of the S (network support) layer and stakers also 50%.  If it becomes necessary to build vote nodes for delegation, they would naturally also be counted into network support and acquire 5% of the S layer vote from both Masternodes and Stakers, totalling 10% of the S layer vote. 
 Vote options which are not blocked by layers pass to the system wide iterative ranked vote where each layer (N^2,S,I)  receives 1/3 of the vote weight.  The winning option of that vote passes and is accepted by the PIVX community. 
 
-Calibration
+## Calibration
 Until we actually run the system, its behavior can not be entirely predicted.  Some have expressed fears of deadlock and other potential problems.  These kinds of issues are dealt with by means of tuning parameters.  Tuning parameters are slight adjustments to the voting math in order to perfect its behavior.  To begin with, for example, we will add 5% extra weight to the null (do nothing) option for the final vote counting.  This helps assure us that the proposals that are passed are high quality.  Each layer will also block proposal options on net negative vote count. In case of deadlock, this parameter could be adjusted, blocking could for example be moved back to -5% total layer vote in order to block. 
 
-Meta-Voting 
+## Meta-Voting 
 Meta-votes are just votes with special thresholding for the meta-vote purpose. These votes are allowed only to operate on the voting system or primary documents of the system its self such as the Manifesto and consensus model.  They can be used to tune/calibrate the system as described in that section. 
 Any meta-vote operating on normal system decisions is invalid and not to be implemented. Any normal vote operating on the voting system or primary system documents is similarly invalid and not to be implemented.
 In the case of meta-votes, the structure of the decision making system is in question. It's probably appropriate to have two separate sets of criteria for voting. One for the general manifesto, and a second for any other fundamental document. In both cases, the layer blocking option falls out, and macro-vote (combined vote, or final vote) dominates entirely. However, the null (do nothing) option receives 15% advantage for changes in the manifesto, and 10% advantage for changes in the core documents.
 Because the consensus model is assumed to be in a tuning phase for the first 8 years however, the 10% advantage for the null option shall be reduced to 5% for those 8 years.
 
-Onramp
+## Onramp
 Avoiding an identity model requires extra complexity in this system, which then imposes a step-wise implementation. A reasonable ordering of the steps for implementation is as follows. This schedule should be somewhat flexible, based on the needs of other projects and availability of coding talent.
 1. Create an S layer by adding staking vote together to the currently used masternode vote. 
 2. Create the N2 and I layers. Also create a software tool for observing the system behavior. 
@@ -60,5 +60,5 @@ Avoiding an identity model requires extra complexity in this system, which then 
 6. Add more options for protecting the N^2 vote from the PIVX white paper if necessary.  Which options will be appropriate will best be decided in the future. 
 
 
-PIVmetheus white paper
+## PIVmetheus white paper
 This document describes the primary issues and function of the PIVmetheus voting system. For more complete and technical details regarding the voting system of this proposal, see the PIVmetheus white paper. 
