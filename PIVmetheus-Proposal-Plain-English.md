@@ -9,9 +9,11 @@ We believe it is worth the effort to build the model very carefully and very wel
 The system we are about to present is a result of the input of many PIVX community members.  It is based upon many years of study of voting system history and behavior. We argue that:  
 * It uses the best information available, including high class mathematics. 
 * It's the only model that successfully protects small investors. 
-* It avoids historical voting system problems, and produces decisions that maximize the value and success of PIVX.  
+* It avoids historical voting system problems, and produces decisions that maximize the value and success of PIVX. 
 
-It is our hope that PIVmetheus will make an icon of PIVX for high class community decision making. 
+From the perspective of the current Masternode owners, the shift in voting power under PIVmetheus will appear on the surface to be a loss of roughly 60% of their leverage. However, leverage is not always such a straight forward issue. The fact that a small group of individuals are in control of something can make that something less desirable. We expect the leverage to reappear for the Masternode owners as this model should raise the value of their holdings by means of helping to convince new investors that their investments are more safe with a model that protects them and grows their investments. 
+
+We are confident that PIVmetheus will make an icon of PIVX for high class community decision making. 
 
 ## Fundamentals
 Presstab presented an original 3 layer voting model, which was pointed in what many of us believed to be a good direction.  However, the model was not capable of protecting the small investors, which we expect to actually be most of the individuals involved in the community.  
