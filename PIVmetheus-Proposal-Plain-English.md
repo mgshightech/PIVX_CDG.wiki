@@ -6,7 +6,12 @@ Our pathways shall be defined by the rules of the game, both imposed and chosen,
 Because choosing a consensus model is choosing a fate, we believe that the nature of the consensus model chosen is extremely important. 
 We believe it is worth the effort to build the model very carefully and very well. 
 
-The system we are about to present is a result of the input of many PIVX community members.  It is based upon many years of study of voting system history and behavior.  It also uses the best information available, including high class mathematics. It is the only model presented that successfully protects small investors. It also avoids historical voting system problems, and produces decisions that maximize the value and success of PIVX.  PIVmetheus will make an icon of PIVX for high class community decision making. 
+The system we are about to present is a result of the input of many PIVX community members.  It is based upon many years of study of voting system history and behavior. We argue that:  
+* It uses the best information available, including high class mathematics. 
+* It's the only model successfully protects small investors. 
+* It avoids historical voting system problems, and produces decisions that maximize the value and success of PIVX.  
+
+It is our hope that PIVmetheus will make an icon of PIVX for high class community decision making. 
 
 ## Fundamentals
 Presstab presented an original 3 layer voting model, which was pointed in what many of us believed to be a good direction.  However, the model was not capable of protecting the small investors, which we expect to actually be most of the individuals involved in the community.  
