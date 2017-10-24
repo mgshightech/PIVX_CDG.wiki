@@ -8,7 +8,7 @@ We believe it is worth the effort to build the model very carefully and very wel
 
 The system we are about to present is a result of the input of many PIVX community members.  It is based upon many years of study of voting system history and behavior. We argue that:  
 * It uses the best information available, including high class mathematics. 
-* It's the only model successfully protects small investors. 
+* It's the only model that successfully protects small investors. 
 * It avoids historical voting system problems, and produces decisions that maximize the value and success of PIVX.  
 
 It is our hope that PIVmetheus will make an icon of PIVX for high class community decision making. 
