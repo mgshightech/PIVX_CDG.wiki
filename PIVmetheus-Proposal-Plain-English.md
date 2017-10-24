@@ -41,6 +41,7 @@ To operate a must-choose vote, we need only to remove the null option. A ballot 
 2. A
 3. null
 4. C
+
 This configuration ranks B at the top. For layer blocking purposes, it counts B and A as positively voted (+1), and C as negatively voted (-1).  For the final vote, Iterative ranked voting removes losing options from the vote one at a time until only two options remain for comparison.  The removal of losing options and final comparison will be done by means of weighted copeland score.  The weights (relative significance of the vote for a specific public key) will be acquired for the S layer by examining the history of network support on the block chain. For the N^2 and I layers, the weights will be acquired from power voting mathematics as described in the PIVmetheus white paper.  
 
 "Copeland: The score of candidate c is the number of pairwise comparisons she wins (i.e., contests between c and another candidate a such that there is a majority of voters preferring c to a) minus the number of pairwise comparisons she loses. The candidates with the highest score win." 
