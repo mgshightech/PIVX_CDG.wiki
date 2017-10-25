@@ -72,7 +72,7 @@ Because the consensus model is assumed to be in a tuning phase for the first 8 y
 
 ## Onramp
 Avoiding an identity model requires extra complexity in this system, which then imposes a step-wise implementation. A reasonable ordering of the steps for implementation is as follows. This schedule should be somewhat flexible, based on the needs of other projects and availability of coding talent.
-1. Create an S layer by adding staking vote together to the currently used masternode vote. 
+1. Create an S layer by adding staking vote together to the currently used masternode vote. Also, the easy voter utility will be required up front. 
 2. Create the N2 and I layers. Also create a software tool for observing the system behavior. 
 3. Observe the system behavior for roughly 1 year. 
 4. Re-tune parameters and add additional adjustments for protecting the small investor vote as appears to be appropriate.  These minor adjustments can be found in the PIVmetheus white paper. Adjust system design if necessary.  Vote delegation is one of these possible adjustments, that is a major adjustment that may be necessary at this time. 
