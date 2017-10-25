@@ -83,6 +83,15 @@ Avoiding an identity model requires extra complexity in this system, which then 
 ## PIVmetheus white paper
 This document describes the primary issues and function of the PIVmetheus voting system. For more complete and technical details regarding the voting system of this proposal, see the PIVmetheus white paper. 
 
+## More References
+https://en.wikipedia.org/wiki/Electoral_system
+https://en.wikipedia.org/wiki/Social_choice_theory
+https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem
+https://en.wikipedia.org/wiki/Gibbard%E2%80%93Satterthwaite_theorem
+https://en.wikipedia.org/wiki/Cardinal_voting
+https://en.wikipedia.org/wiki/Condorcet_paradox
+http://www.cds.caltech.edu/%7Emurray/books/AM05/pdf/am06-complete_16Sep06.pdf
+
 ## Disclaimers
 
 While this document often makes use of the traditional word "vote", it is important to understand that it only appears to be traditional voting from the users perspective. The internal maths will be in the form of weighted network feedback. This appears to be the only means of accomplishing all of the named goals in the document. Therefore, it is appropriate to replace the word "vote" with a phrase such as "inform" or "informing" or "information acquirement" or "decision making event". The use of the word "vote" is for mental convenience of the reader only, and the meaning of the word shall be switched to an altered state defined by this paragraph.
