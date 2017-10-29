@@ -13,6 +13,8 @@ The system we are about to present is a result of the input of many PIVX communi
 
 From the perspective of the current Masternode owners, the shift in voting power under PIVmetheus will appear on the surface to be a loss of roughly 60% of their leverage. However, leverage is not always such a straight forward issue. The fact that a small group of individuals are in control of something can make that something less desirable. We expect the leverage to reappear for the Masternode owners as this model should raise the value of their holdings by means of helping to convince new investors that their investments are more safe with a model that protects them and grows their investments. 
 
+PIVmetheus is compatible with, and essentially includes the Tango proposal. 
+
 We are confident that PIVmetheus will make an icon of PIVX for high class community decision making. 
 
 ## Fundamentals
