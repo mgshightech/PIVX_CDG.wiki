@@ -103,4 +103,5 @@ While this document often makes use of the traditional word "vote", it is import
 
 ## Contributors 
 The information and ideas required to build this document come from a large number of individuals. Many of the contributions are fine details, and only visible in the pivmetheus white paper. <br />
+
 Turtleflax, Openbaringen, Nitya, Presstab, Alexanderluthor, cryptosi, Grant, derek_hansen, Trismegistus, mgshightech, eric_stanek, Dino85fr
