@@ -98,5 +98,6 @@ http://www.cds.caltech.edu/%7Emurray/books/AM05/pdf/am06-complete_16Sep06.pdf
 
 While this document often makes use of the traditional word "vote", it is important to understand that it only appears to be traditional voting from the users perspective. The internal maths will be in the form of weighted network feedback. This appears to be the only means of accomplishing all of the named goals in the document. Therefore, it is appropriate to replace the word "vote" with a phrase such as "inform" or "informing" or "information acquirement" or "decision making event". The use of the word "vote" is for mental convenience of the reader only, and the meaning of the word shall be switched to an altered state defined by this paragraph.
 
-## Contributors: The information and ideas required to build this document come from a large number of individuals. Many of the contributions are only visible in the pivmetheus white paper.
+## Contributors: 
+The information and ideas required to build this document come from a large number of individuals. Many of the contributions are only visible in the pivmetheus white paper.
 Turtleflax, Openbaringen, Nitya, Presstab, Alexanderluthor, cryptosi, Grant, derek_hansen, Trismegistus, mgshightech, eric_stanek, Dino85fr
