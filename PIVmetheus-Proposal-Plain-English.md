@@ -1,5 +1,6 @@
 # PIVmetheus voting system proposal
 PIVmetheus is compatible with, and essentially includes the Tango proposal. 
+PIVmetheus is a long term plan while Tango is a short term plan. 
 
 Wherever we begin, we and the world around us all will change with time. In subtle, complex and unpredictable ways. <br />
 Like the performance of a long journey, the decisions that we make will determine where we end more so than the place of our beginning. <br />
